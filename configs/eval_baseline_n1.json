@@ -1,0 +1,1 @@
+{"n": 1, "pose": "net", "episodes": 60, "seed": 6000, "ddim_steps": 10, "max_steps": 400, "label": "baseline_n1"}

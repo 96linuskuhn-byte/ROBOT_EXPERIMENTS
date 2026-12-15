@@ -1,0 +1,1 @@
+{"n": 16, "twin": "snapshot", "pose": "net", "episodes": 60, "seed": 6000, "ddim_steps": 10, "max_steps": 400, "w_fine": 0.3, "label": "best_of_16_oracle"}

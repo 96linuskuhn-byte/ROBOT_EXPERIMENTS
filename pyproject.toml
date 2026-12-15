@@ -1,0 +1,19 @@
+[project]
+name = "pusht-so101"
+version = "0.1.0"
+description = "Push-T mit dem SO-101 in MuJoCo: Experte, Policy, Wahrnehmung, digitaler Zwilling"
+requires-python = ">=3.12"
+# Getestet mit diesen Versionen (nicht fest gepinnt):
+dependencies = [
+    "mujoco>=4.1",
+    "lerobot==0.7.1",
+    "torch>=2.5",
+    "torchvision",
+    "numpy>=2",
+    "av",
+    "pillow",
+]
+
+[tool.setuptools]
+packages = ["pusht"]
+py-modules = []

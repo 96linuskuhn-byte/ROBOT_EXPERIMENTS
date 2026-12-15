@@ -1,0 +1,17 @@
+# Umgebung und Ausgaben (gross, wieder erzeugbar)
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+outputs/
+datasets/
+MUJOCO_LOG.TXT
+nohup.out
+# Modelle und Daten
+*.pt
+*.safetensors
+*.npz
+*.npy
+*.mp4
+*.gif
+*.parquet
